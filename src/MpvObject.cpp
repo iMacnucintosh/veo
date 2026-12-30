@@ -253,8 +253,8 @@ void MpvObject::setSpeed(double s) {
     mpv_set_property_async(m_mpv, 0, "speed", MPV_FORMAT_DOUBLE, &s);
 }
 
-void MpvObject::setSubDelay(double d) {
-    mpv_set_property_async(m_mpv, 0, "sub-delay", MPV_FORMAT_DOUBLE, &d);
+void MpvObject::setSubDelay(double delay) {
+    mpv_set_property_async(m_mpv, 0, "sub-delay", MPV_FORMAT_DOUBLE, &delay);
 }
 
 void MpvObject::seek(double seconds, bool relative) {
